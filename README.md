@@ -8,6 +8,15 @@ A Chrome extension that adds two buttons to earnings call transcripts on
 
 No build step, no libraries, no network requests. Plain JS, CSS, and JSON only.
 
+## Screenshot
+
+Here is how the extension looks on a Morningstar earnings call transcript page:
+
+![Morningstar Transcript Downloader extension in action](assets/screenshots/morningstar-transcript-downloader.png)
+
+Both **Copy Transcript** and **Download PDF** buttons appear at the top right of
+the transcript page, next to the call title.
+
 ## Install
 
 1. Open `chrome://extensions`.
