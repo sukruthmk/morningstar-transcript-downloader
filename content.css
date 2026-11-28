@@ -1,0 +1,71 @@
+/* Styles for the Morningstar Transcript Copy buttons. */
+
+/* When the buttons live inside the company heading, pin them to the right
+   and center them vertically. padding-right reserves space (measured in JS,
+   300px fallback) so long company names do not run underneath the buttons.
+   The :has() rule covers re-renders where the site drops our host class. */
+.company-name.ms-actions-host,
+.company-name:has(> .ms-actions) {
+  position: relative;
+  padding-right: var(--ms-actions-reserve, 300px);
+}
+
+.company-name.ms-actions-host > .ms-actions,
+.company-name:has(> .ms-actions) > .ms-actions {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+/* Fallback layout when there is no company heading: a right-aligned row
+   above the transcript. */
+.ms-actions.ms-actions--row {
+  position: static;
+  transform: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ms-actions .ms-btn {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Success / failure states. */
+.ms-actions .ms-btn.ms-btn--done {
+  color: #00741d;
+}
+
+.ms-actions .ms-btn.ms-btn--fail {
+  color: #c62828;
+}
+
+/* Small screens: icon-only buttons. */
+@media (max-width: 600px) {
+  .company-name.ms-actions-host,
+  .company-name:has(> .ms-actions) {
+    --ms-actions-reserve: 96px;
+  }
+
+  .ms-actions .ms-btn__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .ms-actions .ms-btn .mds-button__icon__sal {
+    margin-right: 0;
+  }
+}
