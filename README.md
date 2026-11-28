@@ -1,4 +1,4 @@
-# Morningstar Transcript Copy
+# Morningstar Transcript Downloader
 
 A Chrome extension that adds two buttons to earnings call transcripts on
 `research.morningstar.com`:
@@ -23,3 +23,7 @@ No build step, no libraries, no network requests. Plain JS, CSS, and JSON only.
   transcript. Viewing a transcript may require a Morningstar login.
 - The PDF uses Helvetica only, so characters outside Western European
   languages (e.g. Chinese) print as `?`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
